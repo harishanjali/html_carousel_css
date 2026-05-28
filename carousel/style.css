@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.carousel{
+    height:600px;
+    display: flex;
+    max-width:900px;
+    flex-direction: column;
+    border: 3px solid black;
+    position: relative;
+}
+.carousel__carousel-item{
+    height:100%;
+}
+.carousel__img{
+    height:100%;
+    width:100%;
+}
+.actions-container{
+    display: flex;
+    width:100%;
+    justify-content: space-between;
+    position: absolute;
+    top:50%;
+}
+.actions-btn{
+    height:36px;
+    width:108px;
+    border-width:0px;
+    border-radius: 2px;
+    cursor:pointer;
+}
+.actions-btn:hover{
+    background-color: brown;
+    color: #fff;
+}

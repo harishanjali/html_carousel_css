@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    height:200vh;
+}
+.my-slick{
+    width:560px;
+    /* position: relative; */
+    /* float: left; */
+    background:#000;
+    color:#fff;
+}
+.slick-item{
+    /* float: left; */
+    height:100%;
+    width:100%;
+}
+.slick-item h1{
+    background: #fff;
+    color: #3498db;
+    font-size: 36px;
+    line-height: 100px;
+    margin: 10px;
+    padding: 2%;
+    /* position: relative; */
+    text-align: center;
+}
+.card-container{
+    width:550px;
+    height:550px;
+    border: 2px solid black;
+    position: relative;
+}
+.main-cards-container{
+    width:900px;
+    height:550px;
+    border: 2px solid black;
+    position: relative;
+}
+.inside-card{
+    width:450px;
+    height:450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 2px solid black;
+    position: absolute;
+    top:0px;
+}
+.card-image{
+    height:450px;
+    width:450px;
+}
+.date-box{
+    background-color: #fff;
+    width:80px;
+    align-self: flex-end;
+}
+.content-container{
+    background-color: black;
+    color:#fff;
+    font-size:12px;
+    opacity:0.8;
+}

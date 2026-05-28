@@ -1,0 +1,93 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    color: #fff;
+    font-family: 'Lato';
+}
+h3{
+    color: #000;
+}
+.outer-div{
+    background-color:green;
+    height: 400px;
+    width:400px;
+}
+.inr-div{
+    background-color: crimson;
+    height:200px;
+    width: 200px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.inner-div{
+    background-color: crimson;
+    height:200px;
+    width: 200px;
+    transition: transform 1s cubic-bezier(0.57, 0.18, 0.65, 1.57);/*linear ease-in ease-out cubic-bezier for custom animations*/
+    text-align: center;
+}
+.outer-div:hover .inner-div{
+    transform: translateX(100%);
+    background-color: indianred;
+}
+
+.new-outer-div{
+    background-color:green;
+    height: 400px;
+    width:400px;
+}
+.new-inner-div{
+    background-color: crimson;
+    height:200px;
+    width: 200px;
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: left-right 2s ease-in forwards infinite alternate;
+}
+.new-outer-div:hover .new-inner-div{
+    animation-play-state: paused;
+}
+
+@keyframes left-right{
+    0%{
+        transform: translateX(0);
+    }
+    33%{
+        transform: rotate(180deg);
+    }
+    66%{
+        transform: translateX(100%) translateY(100%);
+    }
+    100%{
+        transform: translateX(100%);
+    }
+}
+.outer-spin-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner-spin-div{
+    border-radius:100px;
+    height:200px;
+    width:200px;
+    border:16px solid rgb(216, 231, 231);
+    border-top:16px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 2s ease-in;
+}
+
+.outer-spin-div:hover .inner-spin-div{
+    transform: rotate(360deg);
+}
